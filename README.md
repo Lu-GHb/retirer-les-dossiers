@@ -4,7 +4,7 @@ Script Windows (`.bat`) qui sort tous les fichiers des sous-dossiers vers le dos
 
 ## Téléchargement
 
-**[Page de téléchargement](https://ton-pseudo.github.io/retirer-les-dossiers)**
+**[Page de téléchargement](https://lu-ghb.github.io/retirer-les-dossiers/)**
 
 ## Utilisation
 
