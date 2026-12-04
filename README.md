@@ -9,7 +9,7 @@ Script Windows (`.bat`) qui sort tous les fichiers des sous-dossiers vers le dos
 ## Utilisation
 
 1. Télécharger `4 Hen - Retirer les dossiers.bat` depuis la page de téléchargement.
-2. Le placer dans le dossier à traiter.
+2. Le placer dans le dossier PS2ISO.
 3. Double-cliquer dessus.
 
 ## Attention
