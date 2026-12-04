@@ -2,9 +2,13 @@
 
 Script Windows (`.bat`) qui sort tous les fichiers des sous-dossiers vers le dossier où se trouve le script, puis supprime les sous-dossiers.
 
+## Téléchargement
+
+**[Page de téléchargement](https://ton-pseudo.github.io/retirer-les-dossiers)**
+
 ## Utilisation
 
-1. Télécharger `4 Hen - Retirer les dossiers.bat`.
+1. Télécharger `4 Hen - Retirer les dossiers.bat` depuis la page de téléchargement.
 2. Le placer dans le dossier à traiter.
 3. Double-cliquer dessus.
 
